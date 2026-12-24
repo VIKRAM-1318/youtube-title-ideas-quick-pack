@@ -1,0 +1,6 @@
+# Fictional sample input - invented for demonstration, not a real channel.
+topic: fixing a leaking kitchen tap without a plumber
+audience: first-time homeowners
+main_point: replace a worn washer with basic tools
+keyword: fix a leaking tap
+format: step-by-step tutorial
